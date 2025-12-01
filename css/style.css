@@ -1,0 +1,725 @@
+/****** General ***********/
+* {
+  font-family: "Raleway", sans-serif;
+}
+
+:root {
+  --main-color: #0065fc;
+  --main-bg-color: #f2f2f2;
+  --filter-bg-color: #deebff;
+}
+
+.fa-solid {
+  color: var(--main-color);
+}
+
+body {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+main {
+  width: 100%;
+  max-width: 1440px;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+/* navigation*/
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1440px;
+  padding-left: 30px;
+  padding-right: 30px;
+  margin-bottom: 20px;
+}
+.menu {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.ankor {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.logo {
+  width: 61px;
+  height: 29px;
+}
+nav ul {
+  list-style: none; /* Remove default list styling */
+  display: flex;
+}
+
+nav li {
+  margin-right: 45px; /* Space between each nav item */
+}
+
+nav a {
+  text-decoration: none; /* Remove underline from links */
+  color: #333; /* Text color */
+  font-size: 16px;
+}
+
+nav a:hover {
+  color: #0065fc; /* Color change on hover */
+  border-top: #0065fc 3px solid;
+  padding-top: 15px;
+}
+
+/*searchblock*/
+form {
+  display: flex;
+  width: 26%;
+  height: 49px;
+  border: 1px solid #f2f2f2;
+  border-radius: 15px;
+  margin-bottom: 24px;
+}
+.titleblock {
+  display: flex;
+  flex-direction: column;
+}
+
+.fa-location-dot {
+  color: #000000;
+  font-size: 16px;
+  justify-content: center;
+}
+
+.locationbutton {
+  border-radius: 15px 0 0 15px;
+  border: 1px solid #f2f2f2;
+  width: 65px;
+  height: fit-content;
+  height: 49px;
+  cursor: pointer;
+}
+.locationbutton:hover {
+  background-color: #f7f7f7;
+}
+
+input {
+  border: none;
+  width: 100%;
+  height: 96%;
+  text-align: center;
+  font-weight: 700;
+  font-size: large;
+}
+.searchbutton {
+  border: unset;
+  background-color: #0065fc;
+  width: 132px;
+  font-weight: bold;
+  border-radius: 0 15px 15px 0;
+  font-size: large;
+  cursor: pointer;
+}
+.searchtitle {
+  color: #f2f2f2;
+}
+/*filter block*/
+.filterblock {
+  display: flex;
+  flex-direction: row;
+  justify-content: left;
+  align-items: center;
+  max-width: 100%;
+  height: 50px;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+.magnifying-glassTab {
+  display: none;
+}
+.titleblock h1 {
+  margin-bottom: 0;
+}
+.filterbutton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  border-radius: 25px;
+  border: 2px solid #f2f2f2;
+  background-color: #ffffff;
+  height: 50px;
+  gap: 15px;
+  padding: 0 16px;
+  cursor: pointer;
+  font-size: 17px;
+}
+.filtersection {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 20px;
+}
+.filtertitle {
+  display: flex;
+  font-weight: 700;
+  border: none;
+  height: 50px;
+  font-size: 17px;
+  justify-content: center;
+  align-items: center;
+  padding-top: 3px;
+  background-color: #ffffff;
+}
+.filterbutton:hover {
+  background-color: #deebff;
+}
+.fa-money-bill-wave {
+  color: #0065fc;
+  justify-content: left;
+}
+/*infobar*/
+
+.infobar {
+  height: 19px;
+  font-size: 16px;
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.infoicon {
+  color: black;
+  border: 1px solid gray;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.fa-circle-info::before {
+  color: #000000;
+}
+.fa-circle-info::after {
+  color: #000000;
+}
+.fa-solid .fa-circle-info {
+  background-color: transparent; /* Supprime le fond de couleur */
+  color: inherit; /* Utilise la couleur héritée pour l'icône */
+  border: blue; /* Supprime les bordures si elles existent */
+}
+.infocaption {
+  margin: unset;
+  padding: 5px;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+  width: 27%;
+  margin-top: 16px;
+}
+
+.section-title {
+  margin-top: 10px;
+  margin-bottom: 4px;
+  font-size: 16px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 20px;
+  padding: 5px;
+  filter: drop-shadow(0px 3px 15px rgba(0, 0, 0, 0.1));
+}
+
+.card-img {
+  object-fit: cover;
+  border-radius: 20px 0 0 20px;
+}
+
+.card-title {
+  font-size: 16px;
+}
+
+.euro {
+  font-weight: 700;
+}
+
+.neutral-star {
+  color: var(--main-bg-color);
+}
+
+/****** Hebergements And Populaires ***********/
+.hebergements-and-populaires {
+  display: flex;
+  justify-content: space-between;
+}
+
+.hebergements-and-populaires section {
+  background-color: var(--main-bg-color);
+  border-radius: 20px;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+/****** Hebergements ***********/
+.hebergements {
+  width: 65%;
+  display: block;
+}
+.cardcontainer a {
+  width: 30%;
+}
+.cardcontainer {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 5px;
+}
+.figcontainer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: unset;
+}
+.imgcaption {
+  padding-left: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+.hebergements img {
+  width: 100%;
+  border-radius: 20px 20px 0 0;
+  height: 120px;
+}
+.card-subtitle {
+  margin: 5px 0 5px 0;
+}
+/****** Populaires ***********/
+.populaires {
+  width: 32%;
+}
+
+.populaires-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.populaires-cards .card {
+  display: flex;
+  margin-top: 33px;
+}
+
+.populaires-cards img {
+  width: 33%;
+  height: 136px;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+}
+
+.populaires-cards .card-content {
+  width: 67%;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.populaires-cards .card-title {
+  margin-top: 10px;
+  margin-bottom: 4px;
+}
+
+.populaires-cards .card-subtitle {
+  margin: 0;
+}
+
+.populaires-cards .card-rating {
+  margin-bottom: 5px;
+}
+.marseille {
+  width: 100%;
+}
+.marseillecontainer {
+  width: 100%;
+  display: flex;
+  gap: 2em;
+  justify-content: center;
+}
+.marseillecard {
+  width: 23%;
+}
+.cardM {
+  background-color: white;
+  border-radius: 20px;
+  padding: 5px;
+  filter: drop-shadow(0px 3px 15px rgba(0, 0, 0, 0.1));
+}
+.imgMarseille {
+  object-fit: cover;
+  border-radius: 20px 20px 0 0;
+  height: 380px;
+}
+figure .figM {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.figM {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: unset;
+  padding: 0;
+  height: 100%;
+}
+
+.activitycaption {
+  font-weight: 600;
+  margin-top: 16px;
+  display: flex;
+  padding-left: 20px;
+  margin-bottom: 15px;
+}
+html,
+body {
+  overflow-x: hidden;
+}
+body {
+  position: relative;
+}
+footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: left;
+  background-color: #f2f2f2;
+  margin-top: 30px;
+  width: 100%;
+  padding: 1.25em;
+  margin-left: -25px;
+  gap: 20%;
+}
+.foot {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px;
+}
+.footer-p {
+  margin: 0 !important;
+}
+/* Le code ci-dessous correspond à la version responsive uniquement */
+
+/****** Media queries ***********/
+/* Medium devices (tablets, less/equal than 1024px) */
+@media (max-width: 1024px) {
+  header {
+    margin-top: 10px;
+  }
+  .main-container {
+    width: 100%;
+  }
+  main {
+    width: 95%;
+    padding: 20px;
+    padding-bottom: 0;
+    align-content: center;
+  }
+  form {
+    width: 45%;
+  }
+  .filterblock {
+    flex-wrap: wrap;
+    height: unset;
+  }
+  .filtertitle {
+    padding-right: 100%;
+    margin: 0;
+  }
+  .hebergements-and-populaires {
+    flex-direction: column;
+    padding: 0;
+  }
+
+  .hebergements {
+    width: 100%;
+  }
+  .cardcontainer {
+    justify-content: space-between;
+  }
+  .hebergements a {
+    width: 30%;
+  }
+
+  .populaires {
+    width: 100%;
+    margin-top: 50px;
+  }
+
+  .populaires-cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .populaires-cards a {
+    width: 32%;
+  }
+
+  .populaires-cards .card-title {
+    margin-right: 0;
+  }
+
+  .populaires-cards .card-subtitle {
+    font-size: 13px;
+  }
+
+  .card-txt {
+  }
+  figure .card .figcontainer {
+    width: 100%;
+  }
+  .imgMarseille {
+    width: 100%;
+    height: 226px;
+  }
+  .cardM .figM {
+    width: 194px;
+    height: 270px;
+  }
+  .marseille {
+    width: auto;
+  }
+  .marseillecontainer {
+    justify-content: space-around;
+    gap: unset;
+  }
+
+  .activitycaption {
+    margin: 15px 0 15px 0;
+  }
+  a.marseillecard {
+    height: auto;
+  }
+  footer {
+    margin-bottom: 0;
+    justify-content: space-between;
+    gap: inherit;
+    width: auto;
+  }
+}
+/* Small devices (phones, less than 768px) */
+@media (max-width: 767.98px) {
+  * {
+    font-size: 1em;
+  }
+  body {
+    margin: 0;
+  }
+  .main-container {
+    flex-direction: column;
+    width: 100%;
+    flex-wrap: wrap;
+    padding: 0;
+  }
+  header {
+    flex-direction: column;
+    margin: 10px 0 0 0;
+    padding: 0;
+  }
+  main {
+    width: 100%;
+    margin: 0;
+    padding: unset;
+  }
+  .menu {
+    justify-content: center;
+    margin-bottom: 20px;
+    margin-left: 42px;
+  }
+  .navbar {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  h1 {
+    width: 100%;
+  }
+  .searchtitle {
+    display: none;
+  }
+  .searchblock {
+    margin: 10px;
+  }
+
+  .magnifying-glassTab {
+    display: block;
+    border: unset;
+  }
+  form {
+    width: 100%;
+    justify-content: center;
+  }
+
+  input {
+    justify-content: left;
+  }
+  .searchbutton {
+    width: 70px;
+    border: none;
+    border-radius: 15px;
+    filter: drop-shadow(0px 4px 0 rgba(0, 1, 0, 0.1));
+  }
+  .magnifying-glassTab .fa-solid {
+    color: #ffffff;
+  }
+
+  .ankor {
+    width: 100%;
+  }
+  nav a:hover {
+    padding-top: 37px;
+  }
+  nav li a:hover {
+    border-top: none;
+  }
+  nav li:hover {
+    border-color: #0065fc;
+    color: #0065fc;
+  }
+  nav {
+    width: 100%;
+  }
+  nav ul {
+    width: 100%;
+    padding: 0;
+  }
+  nav li {
+    width: 50%;
+    border-bottom: 3px solid #f2f2f2;
+    padding-bottom: 10px;
+    margin: 0;
+    text-align: center;
+  }
+  .filtres {
+    padding-right: 170px;
+    padding-left: 30px;
+  }
+  .filterblock {
+    height: 200px;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .filtertitle {
+    margin-left: 15px;
+  }
+  .filterbutton {
+    width: 45%;
+    height: 50px;
+    font-size: 13px;
+  }
+  .filtersection {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .filtersection .fa-solid {
+    font-size: 17px;
+  }
+  .infobar {
+    margin: 20px 0 15px 20px;
+    font-size: 1em;
+  }
+  .infoicon {
+    height: 18px;
+    width: 18px;
+  }
+  .infocaption {
+    padding: 14px;
+    font-size: 14px;
+  }
+  .titleblock {
+    justify-content: left;
+  }
+  .hebergements-and-populaires section {
+    border-radius: 0;
+    margin-top: 25px;
+    padding: 20px;
+  }
+  .hebergements {
+    margin-top: 30px;
+  }
+  #Hebergements {
+    order: 2;
+    background-color: #ffffff;
+  }
+  .populaires {
+    background-color: #f2f2f2;
+    order: 1;
+  }
+
+  .section-title {
+    margin-bottom: 20px;
+  }
+  .cardcontainer {
+    display: block;
+  }
+  .figcontainer {
+    margin-bottom: 20px;
+  }
+  .card-subtitle {
+    padding: 0;
+  }
+  .populaires-cards {
+    display: block;
+  }
+  .filtresw {
+    padding-right: 170px;
+  }
+  .marseille {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 8px;
+  }
+  .marseillecard {
+    width: 90%;
+  }
+  .imgMarseille {
+    width: 100%;
+  }
+  .marseillecontainer {
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  .cardM {
+    width: 100%;
+  }
+  .activitycaption {
+    width: 100%;
+    margin: 0;
+    height: 60px;
+    align-items: center;
+  }
+  footer {
+    flex-direction: column;
+    flex-wrap: wrap;
+    margin: 0;
+    width: 100%;
+  }
+  .foot p {
+    padding: 0;
+  }
+}
+/* ... */
